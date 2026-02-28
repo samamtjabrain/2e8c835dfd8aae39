@@ -1,0 +1,112 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.97,0:00:09.10,Default,,0,0,0,,{\i1}[theme music playing]{\i0}
+Dialogue: 0,0:00:35.47,0:00:37.47,Default,,0,0,0,,{\i1}[ominous music playing]{\i0}
+Dialogue: 0,0:00:45.56,0:00:48.35,Default,,0,0,0,,{\i1}[train horn blaring]{\i0}
+Dialogue: 0,0:00:59.93,0:01:01.81,Default,,0,0,0,,{\i1}[footsteps approaching]{\i0}
+Dialogue: 0,0:01:06.26,0:01:08.47,Default,,0,0,0,,{\i1}[footsteps leaving]{\i0}
+Dialogue: 0,0:01:09.47,0:01:11.47,Default,,0,0,0,,{\i1}[ticking]{\i0}
+Dialogue: 0,0:01:17.89,0:01:18.89,Default,,0,0,0,,{\i1}[yawns]{\i0}
+Dialogue: 0,0:01:25.18,0:01:27.31,Default,,0,0,0,,{\i1}[thump then metal screeching]{\i0}
+Dialogue: 0,0:01:50.01,0:01:52.59,Default,,0,0,0,,{\i1}[door opens then closes]{\i0}
+Dialogue: 0,0:02:02.18,0:02:03.97,Default,,0,0,0,,{\i1}What are we stopping here for?{\i0}
+Dialogue: 0,0:02:13.85,0:02:15.81,Default,,0,0,0,,{\i1}[indistinct whispering]{\i0}
+Dialogue: 0,0:02:15.89,0:02:18.14,Default,,0,0,0,,{\i1}-[gasps]{\i0}\N{\i1}-Please get back on board, sir.{\i0}
+Dialogue: 0,0:02:20.60,0:02:23.31,Default,,0,0,0,,{\i1}-What happened?{\i0}\N{\i1}-Just a brief stop.{\i0}
+Dialogue: 0,0:02:23.39,0:02:26.02,Default,,0,0,0,,{\i1}Now, please, sir, return to your cabin.{\i0}
+Dialogue: 0,0:02:26.56,0:02:29.89,Default,,0,0,0,,{\i1}-Is something wrong with the engine?{\i0}\N{\i1}-Nothing of consequence.{\i0}
+Dialogue: 0,0:02:29.97,0:02:33.47,Default,,0,0,0,,{\i1}The boiler. Just need to build up{\i0}\N{\i1}another head of steam.{\i0}
+Dialogue: 0,0:02:34.43,0:02:36.43,Default,,0,0,0,,{\i1}Then, surely, I have time for a smoke.{\i0}
+Dialogue: 0,0:02:36.51,0:02:39.93,Default,,0,0,0,,{\i1}Yes, but... don't wander.{\i0}
+Dialogue: 0,0:02:40.47,0:02:45.30,Default,,0,0,0,,{\i1}Once we're ready to go, I'll call for you{\i0}\N{\i1}to get on board, but only twice.{\i0}
+Dialogue: 0,0:02:45.39,0:02:47.18,Default,,0,0,0,,{\i1}Then we go no matter what.{\i0}
+Dialogue: 0,0:02:59.89,0:03:01.89,Default,,0,0,0,,{\i1}[indistinct whispering continues]{\i0}
+Dialogue: 0,0:03:03.22,0:03:05.60,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:03:10.35,0:03:12.68,Default,,0,0,0,,{\i1}[rustling]{\i0}
+Dialogue: 0,0:03:46.72,0:03:49.10,Default,,0,0,0,,{\i1}[insects chirping]{\i0}
+Dialogue: 0,0:04:12.60,0:04:14.23,Default,,0,0,0,,{\i1}[ominous music playing]{\i0}
+Dialogue: 0,0:04:16.60,0:04:17.60,Default,,0,0,0,,{\i1}Oh.{\i0}
+Dialogue: 0,0:04:19.39,0:04:21.60,Default,,0,0,0,,{\i1}[chuckling]{\i0}
+Dialogue: 0,0:04:26.43,0:04:27.64,Default,,0,0,0,,{\i1}[railman] All aboard!{\i0}
+Dialogue: 0,0:04:30.56,0:04:32.73,Default,,0,0,0,,{\i1}[rustling]{\i0}
+Dialogue: 0,0:04:32.81,0:04:35.85,Default,,0,0,0,,{\i1}[footsteps leaving]{\i0}
+Dialogue: 0,0:04:47.47,0:04:48.30,Default,,0,0,0,,{\i1}Shit.{\i0}
+Dialogue: 0,0:04:48.85,0:04:51.60,Default,,0,0,0,,{\i1}Hello! Hello! I'm here!{\i0}
+Dialogue: 0,0:04:52.10,0:04:53.06,Default,,0,0,0,,{\i1}Can you hear me?{\i0}
+Dialogue: 0,0:04:55.81,0:04:56.64,Default,,0,0,0,,{\i1}Hello!{\i0}
+Dialogue: 0,0:05:00.76,0:05:03.18,Default,,0,0,0,,{\i1}-[railman] All aboard!{\i0}\N{\i1}-Wait.{\i0}
+Dialogue: 0,0:05:03.85,0:05:06.52,Default,,0,0,0,,{\i1}Wait! I'm here! Wait!{\i0}
+Dialogue: 0,0:05:07.14,0:05:08.27,Default,,0,0,0,,{\i1}Please! Wait!{\i0}
+Dialogue: 0,0:05:08.35,0:05:11.18,Default,,0,0,0,,{\i1}[suspenseful music playing]{\i0}
+Dialogue: 0,0:05:12.06,0:05:12.89,Default,,0,0,0,,{\i1}Fuck!{\i0}
+Dialogue: 0,0:05:15.06,0:05:16.81,Default,,0,0,0,,{\i1}Fuck, fuck, fuck!{\i0}
+Dialogue: 0,0:05:21.68,0:05:22.51,Default,,0,0,0,,{\i1}[rustling]{\i0}
+Dialogue: 0,0:05:23.56,0:05:25.27,Default,,0,0,0,,{\i1}-[creature growls]{\i0}\N{\i1}-What?{\i0}
+Dialogue: 0,0:05:25.35,0:05:26.89,Default,,0,0,0,,{\i1}[rustling continues]{\i0}
+Dialogue: 0,0:05:28.47,0:05:29.85,Default,,0,0,0,,{\i1}[creature growls]{\i0}
+Dialogue: 0,0:05:31.64,0:05:32.47,Default,,0,0,0,,{\i1}Hello?{\i0}
+Dialogue: 0,0:05:33.60,0:05:35.18,Default,,0,0,0,,{\i1}[growling continues]{\i0}
+Dialogue: 0,0:05:40.85,0:05:41.98,Default,,0,0,0,,{\i1}What the--?{\i0}
+Dialogue: 0,0:05:43.68,0:05:44.85,Default,,0,0,0,,{\i1}Oh, my God.{\i0}
+Dialogue: 0,0:05:46.93,0:05:48.68,Default,,0,0,0,,{\i1}[shrieks]{\i0}
+Dialogue: 0,0:05:49.68,0:05:51.26,Default,,0,0,0,,{\i1}-[Lairo screams]{\i0}\N{\i1}-[creatures snarling]{\i0}
+Dialogue: 0,0:06:04.22,0:06:06.05,Default,,0,0,0,,{\i1}[grunting]{\i0}
+Dialogue: 0,0:06:08.89,0:06:11.60,Default,,0,0,0,,{\i1}Oh, no. Oh, no, no, no.{\i0}
+Dialogue: 0,0:06:11.68,0:06:13.60,Default,,0,0,0,,{\i1}[panting]{\i0}
+Dialogue: 0,0:06:15.18,0:06:16.26,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:06:17.18,0:06:18.89,Default,,0,0,0,,{\i1}[Lairo screams]{\i0}
+Dialogue: 0,0:06:18.97,0:06:20.60,Default,,0,0,0,,{\i1}[creatures growling]{\i0}
+Dialogue: 0,0:06:25.60,0:06:26.73,Default,,0,0,0,,{\i1}[Lairo screams]{\i0}
+Dialogue: 0,0:06:28.60,0:06:30.06,Default,,0,0,0,,{\i1}[roars]{\i0}
+Dialogue: 0,0:06:31.85,0:06:32.73,Default,,0,0,0,,{\i1}Get back!{\i0}
+Dialogue: 0,0:06:38.64,0:06:40.35,Default,,0,0,0,,{\i1}-[creature growling]{\i0}\N{\i1}-Get back!{\i0}
+Dialogue: 0,0:06:43.89,0:06:45.10,Default,,0,0,0,,{\i1}Oh, my God.{\i0}
+Dialogue: 0,0:06:45.18,0:06:47.22,Default,,0,0,0,,{\i1}[grunting]{\i0}
+Dialogue: 0,0:06:48.18,0:06:49.22,Default,,0,0,0,,{\i1}The train.{\i0}
+Dialogue: 0,0:06:51.56,0:06:52.73,Default,,0,0,0,,{\i1}Hey!{\i0}
+Dialogue: 0,0:06:52.81,0:06:53.94,Default,,0,0,0,,{\i1}Wait!{\i0}
+Dialogue: 0,0:06:55.01,0:06:56.30,Default,,0,0,0,,{\i1}Please, wait!{\i0}
+Dialogue: 0,0:07:01.64,0:07:02.64,Default,,0,0,0,,{\i1}[shrieks]{\i0}
+Dialogue: 0,0:07:03.31,0:07:04.52,Default,,0,0,0,,{\i1}[snarling]{\i0}
+Dialogue: 0,0:07:11.81,0:07:12.81,Default,,0,0,0,,{\i1}[whimpering]{\i0}
+Dialogue: 0,0:07:13.39,0:07:15.18,Default,,0,0,0,,{\i1}[roars]{\i0}
+Dialogue: 0,0:07:17.72,0:07:20.43,Default,,0,0,0,,{\i1}[heavy breathing]{\i0}
+Dialogue: 0,0:07:20.51,0:07:21.93,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:07:25.64,0:07:26.81,Default,,0,0,0,,{\i1}[railman] Get lost!{\i0}
+Dialogue: 0,0:07:26.89,0:07:28.06,Default,,0,0,0,,{\i1}Begone!{\i0}
+Dialogue: 0,0:07:28.14,0:07:29.27,Default,,0,0,0,,{\i1}Get back!{\i0}
+Dialogue: 0,0:07:29.35,0:07:30.60,Default,,0,0,0,,{\i1}Get off!{\i0}
+Dialogue: 0,0:07:30.68,0:07:32.43,Default,,0,0,0,,{\i1}-Get moving!{\i0}\N{\i1}-[snarling]{\i0}
+Dialogue: 0,0:07:36.89,0:07:37.85,Default,,0,0,0,,{\i1}Let's go!{\i0}
+Dialogue: 0,0:07:37.93,0:07:38.81,Default,,0,0,0,,{\i1}Come on!{\i0}
+Dialogue: 0,0:07:41.06,0:07:43.31,Default,,0,0,0,,{\i1}[roars]{\i0}
+Dialogue: 0,0:07:45.18,0:07:48.64,Default,,0,0,0,,{\i1}-[panting]{\i0}\N{\i1}-[train horn blaring]{\i0}
+Dialogue: 0,0:07:48.72,0:07:49.68,Default,,0,0,0,,{\i1}Get up here.{\i0}
+Dialogue: 0,0:07:52.26,0:07:55.01,Default,,0,0,0,,{\i1}They-- They don't like fire.{\i0}
+Dialogue: 0,0:07:57.01,0:07:58.68,Default,,0,0,0,,{\i1}They don't like it at all.{\i0}
+Dialogue: 0,0:07:58.76,0:08:00.09,Default,,0,0,0,,{\i1}What are those things?{\i0}
+Dialogue: 0,0:08:01.10,0:08:04.85,Default,,0,0,0,,{\i1}Near as I can tell,{\i0}\N{\i1}most of them used to be people.{\i0}
+Dialogue: 0,0:08:06.39,0:08:09.27,Default,,0,0,0,,{\i1}Maybe some got lost crossing the plains.{\i0}
+Dialogue: 0,0:08:10.22,0:08:13.14,Default,,0,0,0,,{\i1}Or maybe others got off the train{\i0}\N{\i1}at the wrong place.{\i0}
+Dialogue: 0,0:08:14.10,0:08:15.02,Default,,0,0,0,,{\i1}I don't know.{\i0}
+Dialogue: 0,0:08:15.10,0:08:18.23,Default,,0,0,0,,{\i1}This... This has happened before?{\i0}
+Dialogue: 0,0:08:19.10,0:08:20.77,Default,,0,0,0,,{\i1}Happens every now and then.{\i0}
+Dialogue: 0,0:08:21.39,0:08:25.10,Default,,0,0,0,,{\i1}The train loses steam always at this spot.{\i0}
+Dialogue: 0,0:08:25.97,0:08:30.39,Default,,0,0,0,,{\i1}And then it's like{\i0}\N{\i1}a kind of door opens up out there.{\i0}
+Dialogue: 0,0:08:32.81,0:08:36.81,Default,,0,0,0,,{\i1}I figure it leads to some other world.{\i0}
+Dialogue: 0,0:08:36.89,0:08:38.89,Default,,0,0,0,,{\i1}[dramatic music playing]{\i0}
+Dialogue: 0,0:08:46.51,0:08:50.55,Default,,0,0,0,,{\i1}Sir... best not to mention this to anyone.{\i0}
+Dialogue: 0,0:08:51.64,0:08:53.43,Default,,0,0,0,,{\i1}They won't believe you anyway.{\i0}
+Dialogue: 0,0:09:06.31,0:09:08.98,Default,,0,0,0,,{\i1}[creatures growling]{\i0}
+Dialogue: 0,0:09:22.68,0:09:26.18,Default,,0,0,0,,{\i1}[theme music playing]{\i0}
